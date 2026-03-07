@@ -1,35 +1,34 @@
-function Home() {
+function Inicio() {
   return (
     <div className="page home-page">
       <section className="hero">
-        <p className="eyebrow">Modern Infrastructure, Simplified</p>
-        <h1>TITLE MODIFIED</h1>
+        <p className="eyebrow">Infraestructura moderna, simplificada</p>
+        <h1>TÍTULO MODIFICADO</h1>
         <p className="hero-copy">
-          Acme Cloud helps teams launch faster with secure hosting, actionable
-          analytics, and white-glove support.
+          Acme Cloud ayuda a los equipos a lanzar más rápido con alojamiento seguro, análisis procesables y soporte de guante blanco.
         </p>
         <div className="hero-actions">
           <button type="button" className="primary-btn">
-            Start Free Trial
+            Pruébelo gratis
           </button>
           <button type="button" className="secondary-btn">
-            Book a Demo
+            Reserve una demostración
           </button>
         </div>
       </section>
 
       <section className="feature-grid">
         <article className="feature-card">
-          <h3>Fast Deployments</h3>
-          <p>Ship updates globally in minutes with our edge-first platform.</p>
+          <h3>Implementaciones rápidas.</h3>
+          <p>Envía actualizaciones a todo el mundo en cuestión de minutos con nuestra plataforma de vanguardia.</p>
         </article>
         <article className="feature-card">
-          <h3>Built-in Security</h3>
-          <p>Protect your app with automatic SSL, backups, and monitoring.</p>
+          <h3>Seguridad integrada</h3>
+          <p>Proteja su aplicación con SSL automático, copias de seguridad y monitoreo.</p>
         </article>
         <article className="feature-card">
-          <h3>Realtime Insights</h3>
-          <p>Understand traffic, usage, and growth from one clean dashboard.</p>
+          <h3>Información en tiempo real</h3>
+          <p>Comprende el tráfico, el uso y el crecimiento desde un panel limpio.</p>
         </article>
       </section>
     </div>
