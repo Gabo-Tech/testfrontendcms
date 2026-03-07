@@ -1,4 +1,22 @@
 {
   "version": 1,
-  "locales": {}
+  "locales": {
+    "en": {
+      ".text.1": "Acme Cloud",
+      ".text.2": "Home",
+      ".text.3": "About",
+      ".text.4": "Modern Infrastructure, Simplified",
+      ".text.5": "TITLE MODIFIED",
+      ".text.6": "Acme Cloud helps teams launch faster with secure hosting, actionable analytics, and white-glove support.",
+      ".text.7": "Start Free Trial",
+      ".text.8": "Book a Demo",
+      ".text.9": "Fast Deployments",
+      ".text.10": "Ship updates globally in minutes with our edge-first platform.",
+      ".text.11": "Built-in Security",
+      ".text.12": "Protect your app with automatic SSL, backups, and monitoring.",
+      ".text.13": "Realtime Insights",
+      ".text.14": "Understand traffic, usage, and growth from one clean dashboard.",
+      ".text.15": "Built for startups that want to move faster."
+    }
+  }
 }
