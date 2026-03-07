@@ -1,4 +1,4 @@
-function About() {
+function Acerca de() {
   return (
     <div className="page about-page">
       <section className="about-hero">
