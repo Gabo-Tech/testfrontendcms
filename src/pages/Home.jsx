@@ -3,7 +3,7 @@ function Home() {
     <div className="page home-page">
       <section className="hero">
         <p className="eyebrow">Modern Infrastructure, Simplified</p>
-        <h1>Scale your business with confidence.</h1>
+        <h1>TITLE MODIFIED</h1>
         <p className="hero-copy">
           Acme Cloud helps teams launch faster with secure hosting, actionable
           analytics, and white-glove support.
