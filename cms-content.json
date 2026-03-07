@@ -1,6 +1,6 @@
 {
-  "createdAt": "2026-03-07T18:57:27.995Z",
-  "updatedAt": "2026-03-07T18:57:39.239Z",
+  "createdAt": "2026-03-07T18:58:27.604Z",
+  "updatedAt": "2026-03-07T18:58:54.901Z",
   "nodes": [
     {
       "id": "dom_txt_1",
@@ -38,7 +38,7 @@
       "key": ".text.2",
       "type": "text",
       "label": "a",
-      "value": "Home",
+      "value": "Inicio",
       "selector": "a",
       "sourceRefs": [
         {
@@ -69,7 +69,7 @@
       "key": ".text.3",
       "type": "text",
       "label": "a",
-      "value": "About",
+      "value": "Acerca de",
       "selector": "a",
       "sourceRefs": [
         {
@@ -83,18 +83,18 @@
       "key": ".section.1",
       "type": "section",
       "label": "section.hero",
-      "value": "Modern Infrastructure, Simplified | Scale your business with confidence. | Acme Cloud helps teams launch faster with secure hosting, actionable analytics, and white-glove support. | Start Free TrialBook a Demo",
+      "value": "Modern Infrastructure, Simplified | TITLE MODIFIED | Acme Cloud helps teams launch faster with secure hosting, actionable analytics, and white-glove support. | Start Free TrialBook a Demo",
       "selector": "section.hero",
       "sectionItems": [
         "Modern Infrastructure, Simplified",
-        "Scale your business with confidence.",
+        "TITLE MODIFIED",
         "Acme Cloud helps teams launch faster with secure hosting, actionable analytics, and white-glove support.",
         "Start Free TrialBook a Demo"
       ],
       "sourceRefs": [
         {
           "file": "/",
-          "original": "<p class=\"eyebrow\">Modern Infrastructure, Simplified</p><h1>Scale your business with confidence.</h1><p class=\"hero-copy\">Acme Cloud helps teams launch faster with secure hosting, actionable analytics, and white-glove support.</p><div class=\"hero-actions\"><button type=\"button\" class=\"primary-btn\">Start Free Trial</button><button type=\"button\" class=\"secondary-btn\">Book a Demo</button></div>"
+          "original": "<p class=\"eyebrow\">Modern Infrastructure, Simplified</p><h1>TITLE MODIFIED</h1><p class=\"hero-copy\">Acme Cloud helps teams launch faster with secure hosting, actionable analytics, and white-glove support.</p><div class=\"hero-actions\"><button type=\"button\" class=\"primary-btn\">Start Free Trial</button><button type=\"button\" class=\"secondary-btn\">Book a Demo</button></div>"
         }
       ]
     },
@@ -103,7 +103,7 @@
       "key": ".text.4",
       "type": "text",
       "label": "p.eyebrow",
-      "value": "Modern Infrastructure, Simplified",
+      "value": "Infraestructura moderna, simplificada",
       "selector": "p.eyebrow",
       "sourceRefs": [
         {
@@ -117,12 +117,12 @@
       "key": ".text.5",
       "type": "text",
       "label": "h1",
-      "value": "TITLE MODIFIED",
+      "value": "TÍTULO MODIFICADO",
       "selector": "h1",
       "sourceRefs": [
         {
           "file": "/",
-          "original": "Scale your business with confidence."
+          "original": "TITLE MODIFIED"
         }
       ]
     },
@@ -131,7 +131,7 @@
       "key": ".text.6",
       "type": "text",
       "label": "p.hero-copy",
-      "value": "Acme Cloud helps teams launch faster with secure hosting, actionable analytics, and white-glove support.",
+      "value": "Acme Cloud ayuda a los equipos a lanzar más rápido con alojamiento seguro, análisis procesables y soporte de guante blanco.",
       "selector": "p.hero-copy",
       "sourceRefs": [
         {
@@ -145,7 +145,7 @@
       "key": ".text.7",
       "type": "text",
       "label": "button.primary-btn",
-      "value": "Start Free Trial",
+      "value": "Pruébelo gratis",
       "selector": "button.primary-btn",
       "sourceRefs": [
         {
@@ -159,7 +159,7 @@
       "key": ".text.8",
       "type": "text",
       "label": "button.secondary-btn",
-      "value": "Book a Demo",
+      "value": "Reserve una demostración",
       "selector": "button.secondary-btn",
       "sourceRefs": [
         {
@@ -192,7 +192,7 @@
       "key": ".text.9",
       "type": "text",
       "label": "h3",
-      "value": "Fast Deployments",
+      "value": "Implementaciones rápidas.",
       "selector": "h3",
       "sourceRefs": [
         {
@@ -206,7 +206,7 @@
       "key": ".text.10",
       "type": "text",
       "label": "p",
-      "value": "Ship updates globally in minutes with our edge-first platform.",
+      "value": "Envía actualizaciones a todo el mundo en cuestión de minutos con nuestra plataforma de vanguardia.",
       "selector": "p",
       "sourceRefs": [
         {
@@ -220,7 +220,7 @@
       "key": ".text.11",
       "type": "text",
       "label": "h3",
-      "value": "Built-in Security",
+      "value": "Seguridad integrada",
       "selector": "h3",
       "sourceRefs": [
         {
@@ -234,7 +234,7 @@
       "key": ".text.12",
       "type": "text",
       "label": "p",
-      "value": "Protect your app with automatic SSL, backups, and monitoring.",
+      "value": "Proteja su aplicación con SSL automático, copias de seguridad y monitoreo.",
       "selector": "p",
       "sourceRefs": [
         {
@@ -248,7 +248,7 @@
       "key": ".text.13",
       "type": "text",
       "label": "h3",
-      "value": "Realtime Insights",
+      "value": "Información en tiempo real",
       "selector": "h3",
       "sourceRefs": [
         {
@@ -262,7 +262,7 @@
       "key": ".text.14",
       "type": "text",
       "label": "p",
-      "value": "Understand traffic, usage, and growth from one clean dashboard.",
+      "value": "Comprende el tráfico, el uso y el crecimiento desde un panel limpio.",
       "selector": "p",
       "sourceRefs": [
         {
@@ -276,7 +276,7 @@
       "key": ".text.15",
       "type": "text",
       "label": "p",
-      "value": "Built for startups that want to move faster.",
+      "value": "Creado para startups que quieren moverse más rápido.",
       "selector": "p",
       "sourceRefs": [
         {
