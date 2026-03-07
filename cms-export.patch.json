@@ -1,0 +1,431 @@
+{
+  "generatedAt": "2026-03-07T18:57:39.239Z",
+  "content": {
+    "createdAt": "2026-03-07T18:57:27.995Z",
+    "updatedAt": "2026-03-07T18:57:39.239Z",
+    "nodes": [
+      {
+        "id": "dom_txt_1",
+        "key": ".text.1",
+        "type": "text",
+        "label": "div.brand",
+        "value": "Acme Cloud",
+        "selector": "div.brand",
+        "sourceRefs": [
+          {
+            "file": "/",
+            "original": "Acme Cloud"
+          }
+        ]
+      },
+      {
+        "id": "dom_prop_1",
+        "key": ".property.1",
+        "type": "property",
+        "label": "a",
+        "value": "{\"href\":\"/\"}",
+        "selector": "a",
+        "attrs": {
+          "href": "/"
+        },
+        "sourceRefs": [
+          {
+            "file": "/",
+            "original": "{\"href\":\"/\"}"
+          }
+        ]
+      },
+      {
+        "id": "dom_txt_2",
+        "key": ".text.2",
+        "type": "text",
+        "label": "a",
+        "value": "Home",
+        "selector": "a",
+        "sourceRefs": [
+          {
+            "file": "/",
+            "original": "Home"
+          }
+        ]
+      },
+      {
+        "id": "dom_prop_2",
+        "key": ".property.2",
+        "type": "property",
+        "label": "a",
+        "value": "{\"href\":\"/about\"}",
+        "selector": "a",
+        "attrs": {
+          "href": "/about"
+        },
+        "sourceRefs": [
+          {
+            "file": "/",
+            "original": "{\"href\":\"/about\"}"
+          }
+        ]
+      },
+      {
+        "id": "dom_txt_3",
+        "key": ".text.3",
+        "type": "text",
+        "label": "a",
+        "value": "About",
+        "selector": "a",
+        "sourceRefs": [
+          {
+            "file": "/",
+            "original": "About"
+          }
+        ]
+      },
+      {
+        "id": "dom_sec_1",
+        "key": ".section.1",
+        "type": "section",
+        "label": "section.hero",
+        "value": "Modern Infrastructure, Simplified | Scale your business with confidence. | Acme Cloud helps teams launch faster with secure hosting, actionable analytics, and white-glove support. | Start Free TrialBook a Demo",
+        "selector": "section.hero",
+        "sectionItems": [
+          "Modern Infrastructure, Simplified",
+          "Scale your business with confidence.",
+          "Acme Cloud helps teams launch faster with secure hosting, actionable analytics, and white-glove support.",
+          "Start Free TrialBook a Demo"
+        ],
+        "sourceRefs": [
+          {
+            "file": "/",
+            "original": "<p class=\"eyebrow\">Modern Infrastructure, Simplified</p><h1>Scale your business with confidence.</h1><p class=\"hero-copy\">Acme Cloud helps teams launch faster with secure hosting, actionable analytics, and white-glove support.</p><div class=\"hero-actions\"><button type=\"button\" class=\"primary-btn\">Start Free Trial</button><button type=\"button\" class=\"secondary-btn\">Book a Demo</button></div>"
+          }
+        ]
+      },
+      {
+        "id": "dom_txt_4",
+        "key": ".text.4",
+        "type": "text",
+        "label": "p.eyebrow",
+        "value": "Modern Infrastructure, Simplified",
+        "selector": "p.eyebrow",
+        "sourceRefs": [
+          {
+            "file": "/",
+            "original": "Modern Infrastructure, Simplified"
+          }
+        ]
+      },
+      {
+        "id": "dom_txt_5",
+        "key": ".text.5",
+        "type": "text",
+        "label": "h1",
+        "value": "TITLE MODIFIED",
+        "selector": "h1",
+        "sourceRefs": [
+          {
+            "file": "/",
+            "original": "Scale your business with confidence."
+          }
+        ]
+      },
+      {
+        "id": "dom_txt_6",
+        "key": ".text.6",
+        "type": "text",
+        "label": "p.hero-copy",
+        "value": "Acme Cloud helps teams launch faster with secure hosting, actionable analytics, and white-glove support.",
+        "selector": "p.hero-copy",
+        "sourceRefs": [
+          {
+            "file": "/",
+            "original": "Acme Cloud helps teams launch faster with secure hosting, actionable analytics, and white-glove support."
+          }
+        ]
+      },
+      {
+        "id": "dom_txt_7",
+        "key": ".text.7",
+        "type": "text",
+        "label": "button.primary-btn",
+        "value": "Start Free Trial",
+        "selector": "button.primary-btn",
+        "sourceRefs": [
+          {
+            "file": "/",
+            "original": "Start Free Trial"
+          }
+        ]
+      },
+      {
+        "id": "dom_txt_8",
+        "key": ".text.8",
+        "type": "text",
+        "label": "button.secondary-btn",
+        "value": "Book a Demo",
+        "selector": "button.secondary-btn",
+        "sourceRefs": [
+          {
+            "file": "/",
+            "original": "Book a Demo"
+          }
+        ]
+      },
+      {
+        "id": "dom_sec_2",
+        "key": ".section.2",
+        "type": "section",
+        "label": "section.feature-grid",
+        "value": "Fast DeploymentsShip updates globally in minutes with our edge-first platform. | Built-in SecurityProtect your app with automatic SSL, backups, and monitoring. | Realtime InsightsUnderstand traffic, usage, and growth from one clean dashboard.",
+        "selector": "section.feature-grid",
+        "sectionItems": [
+          "Fast DeploymentsShip updates globally in minutes with our edge-first platform.",
+          "Built-in SecurityProtect your app with automatic SSL, backups, and monitoring.",
+          "Realtime InsightsUnderstand traffic, usage, and growth from one clean dashboard."
+        ],
+        "sourceRefs": [
+          {
+            "file": "/",
+            "original": "<article class=\"feature-card\"><h3>Fast Deployments</h3><p>Ship updates globally in minutes with our edge-first platform.</p></article><article class=\"feature-card\"><h3>Built-in Security</h3><p>Protect your app with automatic SSL, backups, and monitoring.</p></article><article class=\"feature-card\"><h3>Realtime Insights</h3><p>Understand traffic, usage, and growth from one clean dashboard.</p></article>"
+          }
+        ]
+      },
+      {
+        "id": "dom_txt_9",
+        "key": ".text.9",
+        "type": "text",
+        "label": "h3",
+        "value": "Fast Deployments",
+        "selector": "h3",
+        "sourceRefs": [
+          {
+            "file": "/",
+            "original": "Fast Deployments"
+          }
+        ]
+      },
+      {
+        "id": "dom_txt_10",
+        "key": ".text.10",
+        "type": "text",
+        "label": "p",
+        "value": "Ship updates globally in minutes with our edge-first platform.",
+        "selector": "p",
+        "sourceRefs": [
+          {
+            "file": "/",
+            "original": "Ship updates globally in minutes with our edge-first platform."
+          }
+        ]
+      },
+      {
+        "id": "dom_txt_11",
+        "key": ".text.11",
+        "type": "text",
+        "label": "h3",
+        "value": "Built-in Security",
+        "selector": "h3",
+        "sourceRefs": [
+          {
+            "file": "/",
+            "original": "Built-in Security"
+          }
+        ]
+      },
+      {
+        "id": "dom_txt_12",
+        "key": ".text.12",
+        "type": "text",
+        "label": "p",
+        "value": "Protect your app with automatic SSL, backups, and monitoring.",
+        "selector": "p",
+        "sourceRefs": [
+          {
+            "file": "/",
+            "original": "Protect your app with automatic SSL, backups, and monitoring."
+          }
+        ]
+      },
+      {
+        "id": "dom_txt_13",
+        "key": ".text.13",
+        "type": "text",
+        "label": "h3",
+        "value": "Realtime Insights",
+        "selector": "h3",
+        "sourceRefs": [
+          {
+            "file": "/",
+            "original": "Realtime Insights"
+          }
+        ]
+      },
+      {
+        "id": "dom_txt_14",
+        "key": ".text.14",
+        "type": "text",
+        "label": "p",
+        "value": "Understand traffic, usage, and growth from one clean dashboard.",
+        "selector": "p",
+        "sourceRefs": [
+          {
+            "file": "/",
+            "original": "Understand traffic, usage, and growth from one clean dashboard."
+          }
+        ]
+      },
+      {
+        "id": "dom_txt_15",
+        "key": ".text.15",
+        "type": "text",
+        "label": "p",
+        "value": "Built for startups that want to move faster.",
+        "selector": "p",
+        "sourceRefs": [
+          {
+            "file": "/",
+            "original": "Built for startups that want to move faster."
+          }
+        ]
+      }
+    ]
+  },
+  "operations": [
+    {
+      "file": "index.html",
+      "find": "Acme Cloud",
+      "replace": "Acme Cloud",
+      "occurrence": 1
+    },
+    {
+      "file": "index.html",
+      "find": "{\"href\":\"/\"}",
+      "replace": "{\"href\":\"/\"}",
+      "occurrence": 1
+    },
+    {
+      "file": "index.html",
+      "find": "Home",
+      "replace": "Home",
+      "occurrence": 1
+    },
+    {
+      "file": "index.html",
+      "find": "{\"href\":\"/about\"}",
+      "replace": "{\"href\":\"/about\"}",
+      "occurrence": 1
+    },
+    {
+      "file": "index.html",
+      "find": "About",
+      "replace": "About",
+      "occurrence": 1
+    },
+    {
+      "file": "index.html",
+      "find": "<p class=\"eyebrow\">Modern Infrastructure, Simplified</p><h1>Scale your business with confidence.</h1><p class=\"hero-copy\">Acme Cloud helps teams launch faster with secure hosting, actionable analytics, and white-glove support.</p><div class=\"hero-actions\"><button type=\"button\" class=\"primary-btn\">Start Free Trial</button><button type=\"button\" class=\"secondary-btn\">Book a Demo</button></div>",
+      "replace": "Modern Infrastructure, Simplified Scale your business with confidence. Acme Cloud helps teams launch faster with secure hosting, actionable analytics, and white-glove support. Start Free TrialBook a Demo",
+      "occurrence": 1
+    },
+    {
+      "file": "index.html",
+      "find": "Modern Infrastructure, Simplified",
+      "replace": "Modern Infrastructure, Simplified",
+      "occurrence": 1
+    },
+    {
+      "file": "index.html",
+      "find": "Scale your business with confidence.",
+      "replace": "TITLE MODIFIED",
+      "occurrence": 1
+    },
+    {
+      "file": "index.html",
+      "find": "Acme Cloud helps teams launch faster with secure hosting, actionable analytics, and white-glove support.",
+      "replace": "Acme Cloud helps teams launch faster with secure hosting, actionable analytics, and white-glove support.",
+      "occurrence": 1
+    },
+    {
+      "file": "index.html",
+      "find": "Start Free Trial",
+      "replace": "Start Free Trial",
+      "occurrence": 1
+    },
+    {
+      "file": "index.html",
+      "find": "Book a Demo",
+      "replace": "Book a Demo",
+      "occurrence": 1
+    },
+    {
+      "file": "index.html",
+      "find": "<article class=\"feature-card\"><h3>Fast Deployments</h3><p>Ship updates globally in minutes with our edge-first platform.</p></article><article class=\"feature-card\"><h3>Built-in Security</h3><p>Protect your app with automatic SSL, backups, and monitoring.</p></article><article class=\"feature-card\"><h3>Realtime Insights</h3><p>Understand traffic, usage, and growth from one clean dashboard.</p></article>",
+      "replace": "Fast DeploymentsShip updates globally in minutes with our edge-first platform. Built-in SecurityProtect your app with automatic SSL, backups, and monitoring. Realtime InsightsUnderstand traffic, usage, and growth from one clean dashboard.",
+      "occurrence": 1
+    },
+    {
+      "file": "index.html",
+      "find": "Fast Deployments",
+      "replace": "Fast Deployments",
+      "occurrence": 1
+    },
+    {
+      "file": "index.html",
+      "find": "Ship updates globally in minutes with our edge-first platform.",
+      "replace": "Ship updates globally in minutes with our edge-first platform.",
+      "occurrence": 1
+    },
+    {
+      "file": "index.html",
+      "find": "Built-in Security",
+      "replace": "Built-in Security",
+      "occurrence": 1
+    },
+    {
+      "file": "index.html",
+      "find": "Protect your app with automatic SSL, backups, and monitoring.",
+      "replace": "Protect your app with automatic SSL, backups, and monitoring.",
+      "occurrence": 1
+    },
+    {
+      "file": "index.html",
+      "find": "Realtime Insights",
+      "replace": "Realtime Insights",
+      "occurrence": 1
+    },
+    {
+      "file": "index.html",
+      "find": "Understand traffic, usage, and growth from one clean dashboard.",
+      "replace": "Understand traffic, usage, and growth from one clean dashboard.",
+      "occurrence": 1
+    },
+    {
+      "file": "index.html",
+      "find": "Built for startups that want to move faster.",
+      "replace": "Built for startups that want to move faster.",
+      "occurrence": 1
+    }
+  ],
+  "locales": {
+    "en": {
+      ".text.1": "Acme Cloud",
+      ".text.2": "Home",
+      ".text.3": "About",
+      ".text.4": "Modern Infrastructure, Simplified",
+      ".text.5": "TITLE MODIFIED",
+      ".text.6": "Acme Cloud helps teams launch faster with secure hosting, actionable analytics, and white-glove support.",
+      ".text.7": "Start Free Trial",
+      ".text.8": "Book a Demo",
+      ".text.9": "Fast Deployments",
+      ".text.10": "Ship updates globally in minutes with our edge-first platform.",
+      ".text.11": "Built-in Security",
+      ".text.12": "Protect your app with automatic SSL, backups, and monitoring.",
+      ".text.13": "Realtime Insights",
+      ".text.14": "Understand traffic, usage, and growth from one clean dashboard.",
+      ".text.15": "Built for startups that want to move faster."
+    }
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "value": "9c5adbb06a04d0bd45eeeff3e049061a0c7d7d0b1f7b35061cf27e365c564b08"
+  }
+}
