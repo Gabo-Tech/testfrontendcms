@@ -1,0 +1,158 @@
+#root {
+  width: 100%;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background: #fff;
+  border-bottom: 1px solid #d8e0ea;
+}
+
+.brand {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #133a70;
+}
+
+.site-nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.site-nav a {
+  padding: 0.35rem 0.65rem;
+  border-radius: 8px;
+  color: #2c3f56;
+  transition: background-color 0.2s ease;
+}
+
+.site-nav a:hover {
+  background: #eef4ff;
+}
+
+.site-main {
+  width: min(1100px, 92%);
+  margin: 2rem auto;
+  flex: 1;
+}
+
+.page h1,
+.page h2,
+.page h3 {
+  margin: 0;
+}
+
+.hero {
+  background: linear-gradient(125deg, #0f3d86, #1958bc);
+  color: #fff;
+  border-radius: 16px;
+  padding: 3rem 2rem;
+}
+
+.eyebrow {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.75rem;
+  opacity: 0.9;
+}
+
+.hero h1 {
+  margin-top: 0.5rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.hero-copy {
+  margin-top: 1rem;
+  max-width: 640px;
+  opacity: 0.95;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 0.7rem 1.1rem;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.primary-btn {
+  background: #ffffff;
+  color: #154b9f;
+  font-weight: 600;
+}
+
+.secondary-btn {
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.feature-grid {
+  margin-top: 1.4rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.feature-card {
+  background: #fff;
+  border: 1px solid #d8e0ea;
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+
+.feature-card p {
+  margin-bottom: 0;
+  color: #44566b;
+}
+
+.about-page {
+  display: grid;
+  gap: 1rem;
+}
+
+.about-hero,
+.about-content article {
+  background: #fff;
+  border: 1px solid #d8e0ea;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.about-content {
+  display: grid;
+  gap: 1rem;
+}
+
+.about-content h2 {
+  margin-bottom: 0.35rem;
+}
+
+.about-content p {
+  margin: 0;
+  color: #44566b;
+}
+
+.site-footer {
+  border-top: 1px solid #d8e0ea;
+  background: #fff;
+  padding: 1rem 2rem;
+  color: #5a6c82;
+}
