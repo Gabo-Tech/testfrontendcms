@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "routes": {
+    "/": "index.html",
+    "/about": "src/pages/About.jsx",
+    "/home": "src/pages/Home.jsx"
+  }
+}

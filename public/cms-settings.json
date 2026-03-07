@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "dashboardPath": "/dashboard",
+  "pages": [
+    "/",
+    "/about",
+    "/home"
+  ],
+  "showFloatingButton": false,
+  "autoTranslateEnabled": true
+}

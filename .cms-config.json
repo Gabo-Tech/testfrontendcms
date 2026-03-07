@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "passcodeSalt": "3926d3226b57d0984af0d507aee17cd2",
+  "passcodeHash": "d62dbf22c65af52c80044e12b2178f6cee56f319566d6e94eb50184f6f4668f4",
+  "contentFile": "cms-content.json",
+  "localeDir": "locales",
+  "dashboardPath": "/dashboard",
+  "pages": [
+    "/",
+    "/about",
+    "/home"
+  ]
+}

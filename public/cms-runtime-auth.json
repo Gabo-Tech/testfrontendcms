@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "algorithm": "sha256",
+  "salt": "500a1efe312c602303911ac434085da9",
+  "passcodeHash": "e038fc25dea8754107c853e59817344e8f40b421b9136a82b6e7ef47e0c36a69"
+}
