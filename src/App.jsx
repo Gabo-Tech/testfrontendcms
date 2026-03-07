@@ -23,7 +23,7 @@ function App() {
       </main>
 
       <footer className="site-footer">
-        <p>Built for startups that want to move faster.</p>
+        <p>Creado para startups que quieren moverse más rápido.</p>
       </footer>
     </div>
   )
