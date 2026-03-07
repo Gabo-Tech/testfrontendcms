@@ -1,316 +1,287 @@
 {
-  "createdAt": "2026-03-07T18:56:21.874Z",
-  "updatedAt": "2026-03-07T18:56:21.875Z",
+  "createdAt": "2026-03-07T18:57:27.995Z",
+  "updatedAt": "2026-03-07T18:57:39.239Z",
   "nodes": [
     {
-      "id": "txt_0001",
-      "key": "index_html.text.1",
+      "id": "dom_txt_1",
+      "key": ".text.1",
       "type": "text",
-      "label": "index.html text 1",
-      "value": "testfrontcms",
-      "sourceRefs": [
-        {
-          "file": "index.html",
-          "original": "testfrontcms"
-        }
-      ]
-    },
-    {
-      "id": "txt_0002",
-      "key": "src_app_jsx.text.1",
-      "type": "text",
-      "label": "src/App.jsx text 1",
+      "label": "div.brand",
       "value": "Acme Cloud",
+      "selector": "div.brand",
       "sourceRefs": [
         {
-          "file": "src/App.jsx",
+          "file": "/",
           "original": "Acme Cloud"
         }
       ]
     },
     {
-      "id": "txt_0003",
-      "key": "src_app_jsx.text.2",
-      "type": "text",
-      "label": "src/App.jsx text 2",
-      "value": "Home",
+      "id": "dom_prop_1",
+      "key": ".property.1",
+      "type": "property",
+      "label": "a",
+      "value": "{\"href\":\"/\"}",
+      "selector": "a",
+      "attrs": {
+        "href": "/"
+      },
       "sourceRefs": [
         {
-          "file": "src/App.jsx",
+          "file": "/",
+          "original": "{\"href\":\"/\"}"
+        }
+      ]
+    },
+    {
+      "id": "dom_txt_2",
+      "key": ".text.2",
+      "type": "text",
+      "label": "a",
+      "value": "Home",
+      "selector": "a",
+      "sourceRefs": [
+        {
+          "file": "/",
           "original": "Home"
         }
       ]
     },
     {
-      "id": "txt_0004",
-      "key": "src_app_jsx.text.3",
-      "type": "text",
-      "label": "src/App.jsx text 3",
-      "value": "About",
+      "id": "dom_prop_2",
+      "key": ".property.2",
+      "type": "property",
+      "label": "a",
+      "value": "{\"href\":\"/about\"}",
+      "selector": "a",
+      "attrs": {
+        "href": "/about"
+      },
       "sourceRefs": [
         {
-          "file": "src/App.jsx",
+          "file": "/",
+          "original": "{\"href\":\"/about\"}"
+        }
+      ]
+    },
+    {
+      "id": "dom_txt_3",
+      "key": ".text.3",
+      "type": "text",
+      "label": "a",
+      "value": "About",
+      "selector": "a",
+      "sourceRefs": [
+        {
+          "file": "/",
           "original": "About"
         }
       ]
     },
     {
-      "id": "txt_0005",
-      "key": "src_app_jsx.text.4",
-      "type": "text",
-      "label": "src/App.jsx text 4",
-      "value": "Built for startups that want to move faster.",
+      "id": "dom_sec_1",
+      "key": ".section.1",
+      "type": "section",
+      "label": "section.hero",
+      "value": "Modern Infrastructure, Simplified | Scale your business with confidence. | Acme Cloud helps teams launch faster with secure hosting, actionable analytics, and white-glove support. | Start Free TrialBook a Demo",
+      "selector": "section.hero",
+      "sectionItems": [
+        "Modern Infrastructure, Simplified",
+        "Scale your business with confidence.",
+        "Acme Cloud helps teams launch faster with secure hosting, actionable analytics, and white-glove support.",
+        "Start Free TrialBook a Demo"
+      ],
       "sourceRefs": [
         {
-          "file": "src/App.jsx",
-          "original": "Built for startups that want to move faster."
+          "file": "/",
+          "original": "<p class=\"eyebrow\">Modern Infrastructure, Simplified</p><h1>Scale your business with confidence.</h1><p class=\"hero-copy\">Acme Cloud helps teams launch faster with secure hosting, actionable analytics, and white-glove support.</p><div class=\"hero-actions\"><button type=\"button\" class=\"primary-btn\">Start Free Trial</button><button type=\"button\" class=\"secondary-btn\">Book a Demo</button></div>"
         }
       ]
     },
     {
-      "id": "txt_0006",
-      "key": "src_pages_about_jsx.text.1",
+      "id": "dom_txt_4",
+      "key": ".text.4",
       "type": "text",
-      "label": "src/pages/About.jsx text 1",
-      "value": "About Acme Cloud",
-      "sourceRefs": [
-        {
-          "file": "src/pages/About.jsx",
-          "original": "About Acme Cloud"
-        }
-      ]
-    },
-    {
-      "id": "txt_0007",
-      "key": "src_pages_about_jsx.text.2",
-      "type": "text",
-      "label": "src/pages/About.jsx text 2",
-      "value": "We are a remote-first company helping small teams operate like large enterprises with reliable cloud tooling.",
-      "sourceRefs": [
-        {
-          "file": "src/pages/About.jsx",
-          "original": "We are a remote-first company helping small teams operate like large\n          enterprises with reliable cloud tooling.\n        "
-        }
-      ]
-    },
-    {
-      "id": "txt_0008",
-      "key": "src_pages_about_jsx.text.3",
-      "type": "text",
-      "label": "src/pages/About.jsx text 3",
-      "value": "Our Mission",
-      "sourceRefs": [
-        {
-          "file": "src/pages/About.jsx",
-          "original": "Our Mission"
-        }
-      ]
-    },
-    {
-      "id": "txt_0009",
-      "key": "src_pages_about_jsx.text.4",
-      "type": "text",
-      "label": "src/pages/About.jsx text 4",
-      "value": "Make enterprise-grade infrastructure accessible to every growing business.",
-      "sourceRefs": [
-        {
-          "file": "src/pages/About.jsx",
-          "original": "Make enterprise-grade infrastructure accessible to every growing\n            business.\n          "
-        }
-      ]
-    },
-    {
-      "id": "txt_0010",
-      "key": "src_pages_about_jsx.text.5",
-      "type": "text",
-      "label": "src/pages/About.jsx text 5",
-      "value": "Our Story",
-      "sourceRefs": [
-        {
-          "file": "src/pages/About.jsx",
-          "original": "Our Story"
-        }
-      ]
-    },
-    {
-      "id": "txt_0011",
-      "key": "src_pages_about_jsx.text.6",
-      "type": "text",
-      "label": "src/pages/About.jsx text 6",
-      "value": "Founded in 2021, Acme Cloud started with three engineers who wanted to remove devops bottlenecks for product teams.",
-      "sourceRefs": [
-        {
-          "file": "src/pages/About.jsx",
-          "original": "Founded in 2021, Acme Cloud started with three engineers who wanted\n            to remove devops bottlenecks for product teams.\n          "
-        }
-      ]
-    },
-    {
-      "id": "txt_0012",
-      "key": "src_pages_about_jsx.text.7",
-      "type": "text",
-      "label": "src/pages/About.jsx text 7",
-      "value": "Our Values",
-      "sourceRefs": [
-        {
-          "file": "src/pages/About.jsx",
-          "original": "Our Values"
-        }
-      ]
-    },
-    {
-      "id": "txt_0013",
-      "key": "src_pages_about_jsx.text.8",
-      "type": "text",
-      "label": "src/pages/About.jsx text 8",
-      "value": "Clarity, speed, and trust drive every decision we make for our customers.",
-      "sourceRefs": [
-        {
-          "file": "src/pages/About.jsx",
-          "original": "Clarity, speed, and trust drive every decision we make for our\n            customers.\n          "
-        }
-      ]
-    },
-    {
-      "id": "txt_0014",
-      "key": "src_pages_home_jsx.text.1",
-      "type": "text",
-      "label": "src/pages/Home.jsx text 1",
+      "label": "p.eyebrow",
       "value": "Modern Infrastructure, Simplified",
+      "selector": "p.eyebrow",
       "sourceRefs": [
         {
-          "file": "src/pages/Home.jsx",
+          "file": "/",
           "original": "Modern Infrastructure, Simplified"
         }
       ]
     },
     {
-      "id": "txt_0015",
-      "key": "src_pages_home_jsx.text.2",
+      "id": "dom_txt_5",
+      "key": ".text.5",
       "type": "text",
-      "label": "src/pages/Home.jsx text 2",
-      "value": "Scale your business with confidence.",
+      "label": "h1",
+      "value": "TITLE MODIFIED",
+      "selector": "h1",
       "sourceRefs": [
         {
-          "file": "src/pages/Home.jsx",
+          "file": "/",
           "original": "Scale your business with confidence."
         }
       ]
     },
     {
-      "id": "txt_0016",
-      "key": "src_pages_home_jsx.text.3",
+      "id": "dom_txt_6",
+      "key": ".text.6",
       "type": "text",
-      "label": "src/pages/Home.jsx text 3",
+      "label": "p.hero-copy",
       "value": "Acme Cloud helps teams launch faster with secure hosting, actionable analytics, and white-glove support.",
+      "selector": "p.hero-copy",
       "sourceRefs": [
         {
-          "file": "src/pages/Home.jsx",
-          "original": "Acme Cloud helps teams launch faster with secure hosting, actionable\n          analytics, and white-glove support.\n        "
+          "file": "/",
+          "original": "Acme Cloud helps teams launch faster with secure hosting, actionable analytics, and white-glove support."
         }
       ]
     },
     {
-      "id": "txt_0017",
-      "key": "src_pages_home_jsx.text.4",
+      "id": "dom_txt_7",
+      "key": ".text.7",
       "type": "text",
-      "label": "src/pages/Home.jsx text 4",
+      "label": "button.primary-btn",
       "value": "Start Free Trial",
+      "selector": "button.primary-btn",
       "sourceRefs": [
         {
-          "file": "src/pages/Home.jsx",
-          "original": "Start Free Trial\n          "
+          "file": "/",
+          "original": "Start Free Trial"
         }
       ]
     },
     {
-      "id": "txt_0018",
-      "key": "src_pages_home_jsx.text.5",
+      "id": "dom_txt_8",
+      "key": ".text.8",
       "type": "text",
-      "label": "src/pages/Home.jsx text 5",
+      "label": "button.secondary-btn",
       "value": "Book a Demo",
+      "selector": "button.secondary-btn",
       "sourceRefs": [
         {
-          "file": "src/pages/Home.jsx",
-          "original": "Book a Demo\n          "
+          "file": "/",
+          "original": "Book a Demo"
         }
       ]
     },
     {
-      "id": "txt_0019",
-      "key": "src_pages_home_jsx.text.6",
-      "type": "text",
-      "label": "src/pages/Home.jsx text 6",
-      "value": "Fast Deployments",
+      "id": "dom_sec_2",
+      "key": ".section.2",
+      "type": "section",
+      "label": "section.feature-grid",
+      "value": "Fast DeploymentsShip updates globally in minutes with our edge-first platform. | Built-in SecurityProtect your app with automatic SSL, backups, and monitoring. | Realtime InsightsUnderstand traffic, usage, and growth from one clean dashboard.",
+      "selector": "section.feature-grid",
+      "sectionItems": [
+        "Fast DeploymentsShip updates globally in minutes with our edge-first platform.",
+        "Built-in SecurityProtect your app with automatic SSL, backups, and monitoring.",
+        "Realtime InsightsUnderstand traffic, usage, and growth from one clean dashboard."
+      ],
       "sourceRefs": [
         {
-          "file": "src/pages/Home.jsx",
+          "file": "/",
+          "original": "<article class=\"feature-card\"><h3>Fast Deployments</h3><p>Ship updates globally in minutes with our edge-first platform.</p></article><article class=\"feature-card\"><h3>Built-in Security</h3><p>Protect your app with automatic SSL, backups, and monitoring.</p></article><article class=\"feature-card\"><h3>Realtime Insights</h3><p>Understand traffic, usage, and growth from one clean dashboard.</p></article>"
+        }
+      ]
+    },
+    {
+      "id": "dom_txt_9",
+      "key": ".text.9",
+      "type": "text",
+      "label": "h3",
+      "value": "Fast Deployments",
+      "selector": "h3",
+      "sourceRefs": [
+        {
+          "file": "/",
           "original": "Fast Deployments"
         }
       ]
     },
     {
-      "id": "txt_0020",
-      "key": "src_pages_home_jsx.text.7",
+      "id": "dom_txt_10",
+      "key": ".text.10",
       "type": "text",
-      "label": "src/pages/Home.jsx text 7",
+      "label": "p",
       "value": "Ship updates globally in minutes with our edge-first platform.",
+      "selector": "p",
       "sourceRefs": [
         {
-          "file": "src/pages/Home.jsx",
+          "file": "/",
           "original": "Ship updates globally in minutes with our edge-first platform."
         }
       ]
     },
     {
-      "id": "txt_0021",
-      "key": "src_pages_home_jsx.text.8",
+      "id": "dom_txt_11",
+      "key": ".text.11",
       "type": "text",
-      "label": "src/pages/Home.jsx text 8",
+      "label": "h3",
       "value": "Built-in Security",
+      "selector": "h3",
       "sourceRefs": [
         {
-          "file": "src/pages/Home.jsx",
+          "file": "/",
           "original": "Built-in Security"
         }
       ]
     },
     {
-      "id": "txt_0022",
-      "key": "src_pages_home_jsx.text.9",
+      "id": "dom_txt_12",
+      "key": ".text.12",
       "type": "text",
-      "label": "src/pages/Home.jsx text 9",
+      "label": "p",
       "value": "Protect your app with automatic SSL, backups, and monitoring.",
+      "selector": "p",
       "sourceRefs": [
         {
-          "file": "src/pages/Home.jsx",
+          "file": "/",
           "original": "Protect your app with automatic SSL, backups, and monitoring."
         }
       ]
     },
     {
-      "id": "txt_0023",
-      "key": "src_pages_home_jsx.text.10",
+      "id": "dom_txt_13",
+      "key": ".text.13",
       "type": "text",
-      "label": "src/pages/Home.jsx text 10",
+      "label": "h3",
       "value": "Realtime Insights",
+      "selector": "h3",
       "sourceRefs": [
         {
-          "file": "src/pages/Home.jsx",
+          "file": "/",
           "original": "Realtime Insights"
         }
       ]
     },
     {
-      "id": "txt_0024",
-      "key": "src_pages_home_jsx.text.11",
+      "id": "dom_txt_14",
+      "key": ".text.14",
       "type": "text",
-      "label": "src/pages/Home.jsx text 11",
+      "label": "p",
       "value": "Understand traffic, usage, and growth from one clean dashboard.",
+      "selector": "p",
       "sourceRefs": [
         {
-          "file": "src/pages/Home.jsx",
+          "file": "/",
           "original": "Understand traffic, usage, and growth from one clean dashboard."
+        }
+      ]
+    },
+    {
+      "id": "dom_txt_15",
+      "key": ".text.15",
+      "type": "text",
+      "label": "p",
+      "value": "Built for startups that want to move faster.",
+      "selector": "p",
+      "sourceRefs": [
+        {
+          "file": "/",
+          "original": "Built for startups that want to move faster."
         }
       ]
     }
